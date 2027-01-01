@@ -1,4 +1,5 @@
 import React, { useEffect, useRef, useState } from "react";
+import { createPortal } from "react-dom";
 import { Tilt } from "react-tilt";
 import { motion, AnimatePresence } from "framer-motion";
 import { gsap } from "gsap";
@@ -41,8 +42,11 @@ const ProjectCard = ({ index, name, description, tags, image, source_code_link, 
               className="absolute top-3 right-3 z-10"
               onClick={(e) => e.stopPropagation()} // Stop opening the modal
             >
-              <motion.div
-                onClick={() => window.open(source_code_link, "_blank")}
+              <motion.a
+                href={source_code_link}
+                target="_blank"
+                rel="noopener noreferrer"
+                aria-label={`${name} source code on GitHub`}
                 whileHover={{ scale: 1.1 }}
                 whileTap={{ scale: 0.95 }}
                 className="w-10 h-10 rounded-full flex justify-center items-center cursor-pointer transition-all duration-300"
@@ -54,10 +58,10 @@ const ProjectCard = ({ index, name, description, tags, image, source_code_link, 
               >
                 <img
                   src={github}
-                  alt="source code"
+                  alt=""
                   className="w-5 h-5 object-contain"
                 />
-              </motion.div>
+              </motion.a>
             </div>
           </div>
 
@@ -114,10 +118,9 @@ const Works = () => {
         variants={fadeIn("", "", 0.1, 1)}
         className="mt-3 text-secondary text-[17px] max-w-3xl leading-[30px]"
       >
-        Following projects showcase my skills and experience through real-world
-        examples. Each project is briefly described with links to code
-        repositories. It reflects my ability to solve complex problems, work
-        with different technologies, and manage projects effectively.
+        These are web applications built with PHP, MySQL and the MERN stack.
+        Select a project to see its main features, or open its source code on
+        GitHub.
       </motion.p>
 
       <div className="mt-20 flex flex-wrap gap-7 justify-center">
@@ -132,6 +135,7 @@ const Works = () => {
       </div>
 
       {/* Sleek Glassmorphic Modal */}
+      {createPortal(
       <AnimatePresence>
         {selectedProject && (
           <div className="fixed inset-0 z-50 flex items-center justify-center p-4">
@@ -160,6 +164,7 @@ const Works = () => {
               {/* Close Button */}
               <button
                 onClick={() => setSelectedProject(null)}
+                aria-label="Close project details"
                 className="absolute top-4 right-4 w-9 h-9 rounded-full flex items-center justify-center bg-white/5 hover:bg-accent/20 border border-white/10 hover:border-accent/40 text-secondary hover:text-white transition-all duration-300 text-[18px] font-bold"
               >
                 ✕
@@ -241,7 +246,9 @@ const Works = () => {
             </motion.div>
           </div>
         )}
-      </AnimatePresence>
+      </AnimatePresence>,
+      document.body
+      )}
     </>
   );
 };

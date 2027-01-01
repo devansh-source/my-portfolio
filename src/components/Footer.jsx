@@ -11,13 +11,13 @@ const socialLinks = [
   },
   {
     icon: FaLinkedin,
-    href: "https://www.linkedin.com/in/devansh-panchal-2312112ab/",
+    href: "https://www.linkedin.com/in/devansh-panchal/",
     label: "LinkedIn",
     hoverColor: "#0A66C2",
   },
   {
     icon: FaGithub,
-    href: "https://github.com/",
+    href: "https://github.com/devansh-source",
     label: "GitHub",
     hoverColor: "#ffffff",
   },

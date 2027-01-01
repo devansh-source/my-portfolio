@@ -49,18 +49,15 @@ const About = () => {
         variants={fadeIn("", "", 0.1, 1)}
         className="mt-4 text-secondary text-[17px] max-w-3xl leading-[30px]"
       >
-        I am a passionate software developer with hands-on experience in{" "}
-        <span className="text-white font-semibold">Python, Java, and MySQL</span>,
-        along with a strong foundation in web technologies such as{" "}
-        <span className="text-white font-semibold">HTML, CSS, and JavaScript</span>.
-        I also have a basic understanding of the{" "}
-        <span className="text-accent font-semibold">MERN stack</span> and am
-        continuously improving my skills in full-stack development. I enjoy
-        building efficient, database-driven applications that solve real-world
-        problems. I focus on writing clean, scalable code and delivering
-        reliable, user-friendly solutions.{" "}
-        <span className="text-[#00cea8]">Let&apos;s collaborate</span> to build smart
-        and effective solutions.
+        I&apos;m a web developer at Creative Werk Designs in Nadiad, Gujarat, where
+        I build, customize and maintain websites with{" "}
+        <span className="text-white font-semibold">WordPress, PHP, HTML, CSS and JavaScript</span>.
+        I completed my BCA at Dharmsinh Desai University and am now pursuing an
+        MCA at CHARUSAT alongside my job. I also work on{" "}
+        <span className="text-accent font-semibold">MERN stack</span> projects, and
+        full-stack development is the direction I want to keep growing in.{" "}
+        <span className="text-[#00cea8]">Have a website or project in mind?</span>{" "}
+        Send me a message below.
       </motion.p>
 
       <div className="mt-20 grid grid-cols-1 md:grid-cols-2 lg:grid-cols-4 justify-items-center gap-10">

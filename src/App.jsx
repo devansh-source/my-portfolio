@@ -1,6 +1,7 @@
+import { Suspense } from "react";
 import { BrowserRouter } from "react-router-dom";
 
-import { About, Contact, Experience, Hero, Navbar, Tech, Works, StarsCanvas, ThemeCustomizer, ScrollProgress, Certificates } from "./components";
+import { About, Contact, Experience, Education, Hero, Navbar, Tech, Works, StarsCanvas, ThemeCustomizer, ScrollProgress, Certificates } from "./components";
 import Footer from "./components/Footer";
 
 const App = () => {
@@ -15,13 +16,16 @@ const App = () => {
         </div>
         <About />
         <Experience />
+        <Education />
         <Tech />
         <Works />
         <Certificates />
         <div className='relative z-0'>
           <Contact />
 
-          <StarsCanvas />
+          <Suspense fallback={null}>
+            <StarsCanvas />
+          </Suspense>
           <Footer />
         </div>
       </div>

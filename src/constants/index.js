@@ -31,19 +31,15 @@ import {
   redux,
   tailwind,
   threejs,
-  firstTestimonial,
-  secondTestimonial,
-  thirdTestimonial,
   python,
   java,
 } from '../assets'
+import { SiWordpress, SiPhp } from "react-icons/si";
 
 
 // Company icons
 import ddu from "../assets/company/ddu.png";
 import creative_werk from "../assets/company/creative_werk.png";
-import starbucks from "../assets/company/starbucks.png";
-import meta from "../assets/company/meta.png";
 
 
 export const navLinks = [
@@ -85,65 +81,33 @@ const services = [
 ];
 
 const technologies = [
-  {
-    name: "HTML 5",
-    icon: html,
-  },
-  {
-    name: "CSS 3",
-    icon: css,
-  },
-  {
-    name: "JavaScript",
-    icon: javascript,
-  },
-  {
-    name: "Python",
-    icon: python,
-  },
-  {
-    name: "Java",
-    icon: java,
-  },
-  {
-    name: "MySql",
-    icon: mysql,
-  },
-  {
-    name: "Node JS",
-    icon: nodejs,
-  },
-  {
-    name: "Express JS",
-    icon: express,
-  },
-  {
-    name: "MongoDB",
-    icon: mongodb,
-  },
-  {
-    name: "React JS",
-    icon: reactjs,
-  },
-  {
-    name: "git",
-    icon: git,
-  },
-
-
+  { name: "WordPress", icon: SiWordpress },
+  { name: "PHP", icon: SiPhp },
+  { name: "MySQL", icon: mysql },
+  { name: "JavaScript", icon: javascript },
+  { name: "HTML5", icon: html },
+  { name: "CSS3", icon: css },
+  { name: "React.js", icon: reactjs },
+  { name: "Node.js", icon: nodejs },
+  { name: "Express.js", icon: express },
+  { name: "MongoDB", icon: mongodb },
+  { name: "Python", icon: python },
+  { name: "Java", icon: java },
+  { name: "Git", icon: git },
 ];
 
 const experiences = [
   {
-    title: "Bachelor of Computer Applications (BCA)",
-    company_name: "Dharmsinh Desai University (DDU)",
-    icon: ddu,
-    iconBg: "#000000ff",
-    date: "July 2023 - May 2026",
+    title: "Web Developer",
+    company_name: "Creative Werk Designs",
+    icon: creative_werk,
+    iconBg: "#ffffff",
+    date: "July 2026 – Present",
     points: [
-      "Completed BCA with a focus on software development and database management.",
-      "Developed projects such as Car Rental System, Bakery Management System, Movie Booking System, and Inventory Management System.",
-      "Gaining practical experience in Python, Java, and MySQL.",
+      "Develop and maintain websites using WordPress, PHP, HTML, CSS and JavaScript.",
+      "Customize WordPress websites and roll out feature updates.",
+      "Build responsive layouts and improve user interfaces on existing websites.",
+      "Troubleshoot and fix technical issues as part of ongoing website maintenance.",
     ],
   },
   {
@@ -153,38 +117,26 @@ const experiences = [
     iconBg: "#ffffff",
     date: "December 2025 – March 2026",
     points: [
-      "Developed responsive web interfaces using HTML, CSS, and JavaScript.",
-      "Improved website performance and enhanced user experience.",
-      "Collaborated with team members to develop and maintain web applications.",
-      "Gained hands-on experience in a real-world development environment.",
+      "Assisted in building and maintaining responsive web applications.",
+      "Worked with PHP, MySQL, HTML, CSS and JavaScript to add and improve website functionality.",
+      "Took part in testing, debugging and optimizing web applications.",
     ],
   },
 ];
 
-const testimonials = [
+const education = [
   {
-    testimonial:
-      "I thought it was impossible to make a website as beautiful as our product, but Devansh proved me wrong.",
-    name: "MD Mustaqeem",
-    designation: "Ecommerce",
-    company: "QuickMart",
-    image: firstTestimonial,
+    title: "Master of Computer Applications (MCA)",
+    school: "CHARUSAT",
+    date: "Currently pursuing",
   },
   {
-    testimonial:
-      "I've never met a web developer who truly cares about their clients' success like Devansh does.",
-    name: "Abdul Raheman",
-    designation: "Ecommerce Business",
-    company: "justbuyz",
-    image: secondTestimonial,
-  },
-  {
-    testimonial:
-      "After Devansh optimized our website, our traffic increased by 50%. We can't thank them enough!",
-    name: "James Wang",
-    designation: "CTO",
-    company: "456 Enterprises",
-    image: thirdTestimonial,
+    title: "Bachelor of Computer Applications (BCA)",
+    school: "Dharmsinh Desai University (DDU)",
+    icon: ddu,
+    date: "July 2023 – May 2026",
+    description:
+      "Focused on software development and database management, with projects including car rental, bakery management, movie booking and inventory management systems.",
   },
 ];
 
@@ -192,7 +144,7 @@ const projects = [
   {
     name: "Car Rental System",
     description:
-      "A web-based application designed to manage car rentals and tour bookings efficiently. It allows users to browse available vehicles, check details, and make bookings easily. The system also provides an admin dashboard to manage vehicle availability, customer data, bookings, drivers, and payment records, ensuring smooth and organized operations.",
+      "A college project: a web-based application designed to manage car rentals and tour bookings efficiently. It allows users to browse available vehicles, check details, and make bookings easily. The system also provides an admin dashboard to manage vehicle availability, customer data, bookings, drivers, and payment records, ensuring smooth and organized operations.",
     tags: [
       {
         name: "PHP",
@@ -220,8 +172,7 @@ const projects = [
       },
     ],
     image: car_rental,
-    source_code_link: "https://github.com/",
-    role: "Lead Full-Stack Developer",
+    source_code_link: "https://github.com/devansh-source/car_rental_system",
     features: [
       "Interactive vehicle catalog with filtering and details view",
       "Robust Admin Panel to manage vehicles, drivers, customer records, and bills",
@@ -257,7 +208,7 @@ const projects = [
       },
     ],
     image: bakery,
-    source_code_link: "https://github.com/",
+    source_code_link: "https://github.com/devansh-source/bakery-management-system",
     role: "Backend & Database Developer",
     features: [
       "Product discovery with intuitive add-to-cart functionality",
@@ -290,7 +241,7 @@ const projects = [
       },
     ],
     image: movie_project,
-    source_code_link: "https://github.com/",
+    source_code_link: "https://github.com/devansh-source/Online-Movie-Ticket-Booking",
     role: "Full-Stack MERN Developer",
     features: [
       "Real-time visual seat booking grid and reservation management",
@@ -306,27 +257,27 @@ const certifications = [
   {
     name: "Python for Data Science, AI & Development",
     issuer: "IBM",
-    date: "2025",
+    date: "June 2026",
     icon: python,
-    pdf_link: "/certificates/python_data_science.pdf",
+    pdf_link: "./certificates/python_data_science.pdf",
     skills: ["Python", "Data Science", "AI & Development", "Data Structures"],
   },
   {
     name: "Oracle Java Foundations",
     issuer: "Oracle",
-    date: "2025",
+    date: "August 2025",
     icon: java,
-    pdf_link: "/certificates/oracle_java.pdf",
+    pdf_link: "./certificates/oracle_java.pdf",
     skills: ["Java SE", "Object-Oriented Programming", "Software Foundations"],
   },
   {
     name: "Apply API Testing Fundamentals Using Postman",
-    issuer: "Postman",
-    date: "2026",
+    issuer: "EDUCBA",
+    date: "April 2026",
     icon: "postman",
-    pdf_link: "/certificates/postman_api_testing.pdf",
+    pdf_link: "./certificates/postman_api_testing.pdf",
     skills: ["API Testing", "Postman", "REST APIs", "API Automation"],
   },
 ];
 
-export { services, technologies, experiences, testimonials, projects, certifications };
+export { services, technologies, experiences, education, projects, certifications };

@@ -1,9 +1,9 @@
 name: Deploy to GitHub Pages
 
+# The live site is hosted on Vercel. Run this by hand only if GitHub Pages is
+# enabled in the repository settings.
 on:
-  push:
-    branches:
-      - main
+  workflow_dispatch:
 
 permissions:
   contents: read

@@ -1,3 +1,4 @@
+import { Suspense } from "react";
 import { motion } from "framer-motion";
 import { styles } from "../styles";
 import { ComputersCanvas } from "./canvas";
@@ -10,7 +11,7 @@ const Hero = () => {
       <div className="absolute bottom-1/4 right-1/4 w-64 h-64 bg-[#00cea8]/8 rounded-full blur-[100px] pointer-events-none" />
 
       <div
-        className={`absolute inset-0 top-[120px] max-w-7xl mx-auto ${styles.paddingX} flex flex-row items-start gap-5`}
+        className={`absolute inset-0 top-[120px] max-w-7xl mx-auto z-[1] pointer-events-none ${styles.paddingX} flex flex-row items-start gap-5`}
       >
         {/* Vertical accent line */}
         <div className="flex flex-col justify-center items-center mt-28 md:mt-5">
@@ -47,10 +48,9 @@ const Hero = () => {
             transition={{ duration: 0.8, delay: 0.5, ease: [0.25, 0.46, 0.45, 0.94] }}
             className={`${styles.heroSubText} mt-2 text-white-100`}
           >
-            I develop modern, user {" "}
-            <span className="text-[#00cea8]">interfaces</span>
+            I build responsive websites
             <br />
-            and web applications
+            and <span className="text-[#00cea8]">web applications</span>
           </motion.p>
 
           {/* CTA badges */}
@@ -60,7 +60,7 @@ const Hero = () => {
             transition={{ duration: 0.6, delay: 0.9 }}
             className="mt-8 flex flex-wrap gap-3"
           >
-            {["React", "Node.js", "MySQL", "Python"].map((tech, i) => (
+            {["WordPress", "PHP", "MySQL", "React.js", "Node.js"].map((tech, i) => (
               <motion.span
                 key={tech}
                 initial={{ opacity: 0, scale: 0.8 }}
@@ -75,7 +75,9 @@ const Hero = () => {
         </div>
       </div>
 
-      <ComputersCanvas />
+      <Suspense fallback={null}>
+        <ComputersCanvas />
+      </Suspense>
 
       {/* Scroll indicator */}
       <div className="absolute xs:bottom-10 bottom-7 w-full flex justify-center items-center">
