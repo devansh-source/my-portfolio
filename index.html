@@ -6,23 +6,24 @@
     <title>Devansh Panchal | Full-Stack Web Developer</title>
     <meta name="description" content="Web developer in Nadiad, Gujarat, working with WordPress, PHP, MySQL, JavaScript, React.js and Node.js. See projects, experience and certifications." />
     <meta name="author" content="Devansh Panchal" />
-    <meta name="theme-color" content="#050816" />
+    <meta name="theme-color" content="#15171a" />
     <link rel="canonical" href="https://my-portfolio-lime-three-29.vercel.app/" />
-    <link rel="icon" type="image/png" href="/src/assets/logo.png" />
+    <link rel="icon" type="image/png" href="images/logo.png" />
 
     <meta property="og:type" content="website" />
     <meta property="og:url" content="https://my-portfolio-lime-three-29.vercel.app/" />
     <meta property="og:title" content="Devansh Panchal | Full-Stack Web Developer" />
     <meta property="og:description" content="Web developer in Nadiad, Gujarat, working with WordPress, PHP, MySQL, JavaScript, React.js and Node.js. See projects, experience and certifications." />
-    <meta property="og:image" content="https://my-portfolio-lime-three-29.vercel.app/og-image.png" />
+    <meta property="og:image" content="https://my-portfolio-lime-three-29.vercel.app/og-image.jpg" />
     <meta property="og:image:width" content="1200" />
     <meta property="og:image:height" content="630" />
-    <meta property="og:image:alt" content="Devansh Panchal, Full-Stack Web Developer" />
+    <meta property="og:image:alt" content="Devansh Panchal, web developer" />
     <meta name="twitter:card" content="summary_large_image" />
 
     <link rel="preconnect" href="https://fonts.googleapis.com" />
     <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
-    <link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Poppins:wght@400;500;600;700;800;900&display=swap" />
+    <link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Onest:wght@400;500;600&display=swap" />
+    <link rel="stylesheet" href="css/style.css" />
 
     <script type="application/ld+json">
       {
@@ -38,7 +39,216 @@
     </script>
   </head>
   <body>
-    <div id="root"></div>
-    <script type="module" src="/src/main.jsx"></script>
+    <a class="skip-link" href="#work">Skip to projects</a>
+
+    <!-- Hero -->
+    <header class="hero" id="top">
+      <div class="hero-content">
+        <nav class="nav" aria-label="Main">
+          <span class="nav-place">Nadiad, Gujarat</span>
+          <div class="nav-links">
+            <a href="#work">Work</a>
+            <a href="#skills">Skills</a>
+            <a href="#experience">Experience</a>
+            <a href="#contact">Contact</a>
+          </div>
+        </nav>
+        <div class="hero-grid">
+          <h1><span class="first-name">Devansh</span> <span class="last-name">Panchal</span></h1>
+          <p class="hero-intro">Web developer at Creative Werk Designs, building websites with WordPress, PHP, MySQL and JavaScript.</p>
+          <div class="hero-buttons">
+            <a class="btn btn-accent" href="#work">See my work</a>
+            <a class="btn btn-light" href="/Devansh_Resume.pdf" target="_blank" rel="noopener">Resume</a>
+          </div>
+        </div>
+      </div>
+      <div class="hero-photo">
+        <img src="images/devansh-panchal.webp" srcset="images/devansh-panchal-1000.webp 1000w, images/devansh-panchal.webp 1500w" sizes="(max-width: 980px) 145vw, 1500px" alt="Devansh Panchal smiling in a garden, hands in pockets, in a cream shirt with rolled sleeves" width="1500" height="2000" fetchpriority="high" />
+      </div>
+    </header>
+
+    <main>
+      <!-- Projects -->
+      <section class="section" id="work">
+        <div class="container">
+          <h2>Projects</h2>
+          <div class="projects">
+          <article class="project project-car">
+            <div class="project-text">
+              <h3>Car Rental System</h3>
+              <p>A college project for managing car rentals and tour bookings.</p>
+              <ul>
+                <li>Browse vehicles and book online</li>
+                <li>Manage vehicles, drivers and customers</li>
+                <li>Track bookings and payment records</li>
+              </ul>
+              <p class="project-tech">PHP, CodeIgniter, MySQL, JavaScript</p>
+              <a class="btn btn-light" href="https://github.com/devansh-source/car_rental_system" target="_blank" rel="noopener">View source on GitHub<span class="sr-only"> for Car Rental System</span></a>
+            </div>
+            <div class="project-image">
+              <img src="images/car-rental-screen.webp" alt="Car Rental System home page" width="1600" height="900" loading="lazy" />
+            </div>
+          </article>
+
+          <article class="project project-bakery">
+            <div class="project-text">
+              <h3>Bakery Management System</h3>
+              <p>An online bakery with a shop for customers and an admin side for the owner.</p>
+              <ul>
+                <li>Browse products and add them to a cart</li>
+                <li>Place orders and track them</li>
+                <li>Manage products, stock and delivery</li>
+              </ul>
+              <p class="project-tech">PHP, MySQL, JavaScript</p>
+              <a class="btn btn-light" href="https://github.com/devansh-source/bakery-management-system" target="_blank" rel="noopener">View source on GitHub<span class="sr-only"> for Bakery Management System</span></a>
+            </div>
+            <div class="project-image">
+              <img src="images/bakery-screen.webp" alt="Bakery Management System home page" width="1600" height="900" loading="lazy" />
+            </div>
+          </article>
+
+          <article class="project project-movie">
+            <div class="project-text">
+              <h3>Movie Booking System</h3>
+              <p>A MERN stack application for booking movie tickets online.</p>
+              <ul>
+                <li>Browse movies and check show times</li>
+                <li>Choose seats and see booking history</li>
+                <li>Cancel bookings, with JWT authentication</li>
+              </ul>
+              <p class="project-tech">MongoDB, Express.js, React, Node.js</p>
+              <a class="btn btn-light" href="https://github.com/devansh-source/Online-Movie-Ticket-Booking" target="_blank" rel="noopener">View source on GitHub<span class="sr-only"> for Movie Booking System</span></a>
+            </div>
+            <div class="project-image">
+              <img src="images/movie-booking-screen.webp" alt="Movie Booking System home page" width="1600" height="900" loading="lazy" />
+            </div>
+          </article>
+          </div>
+        </div>
+      </section>
+
+      <!-- Skills -->
+      <section class="section" id="skills">
+        <div class="container skills">
+          <h2>Skills</h2>
+          <ul class="skills-list">
+          <li><img src="images/skills/wordpress.svg" alt="" width="40" height="40" loading="lazy" />WordPress</li>
+          <li><img src="images/skills/php.svg" alt="" width="40" height="40" loading="lazy" />PHP</li>
+          <li><img src="images/skills/mysql.webp" alt="" width="40" height="40" loading="lazy" />MySQL</li>
+          <li><img src="images/skills/javascript.webp" alt="" width="40" height="40" loading="lazy" />JavaScript</li>
+          <li><img src="images/skills/html.webp" alt="" width="40" height="40" loading="lazy" />HTML5</li>
+          <li><img src="images/skills/css.webp" alt="" width="40" height="40" loading="lazy" />CSS3</li>
+          <li><img src="images/skills/reactjs.webp" alt="" width="40" height="40" loading="lazy" />React.js</li>
+          <li><img src="images/skills/nodejs.webp" alt="" width="40" height="40" loading="lazy" />Node.js</li>
+          <li><img src="images/skills/express.webp" alt="" width="40" height="40" loading="lazy" />Express.js</li>
+          <li><img src="images/skills/mongodb.webp" alt="" width="40" height="40" loading="lazy" />MongoDB</li>
+          <li><img src="images/skills/python.webp" alt="" width="40" height="40" loading="lazy" />Python</li>
+          <li><img src="images/skills/java.webp" alt="" width="40" height="40" loading="lazy" />Java</li>
+          <li><img src="images/skills/git.webp" alt="" width="40" height="40" loading="lazy" />Git</li>
+          </ul>
+        </div>
+      </section>
+
+      <!-- Experience -->
+      <section class="section section-grey" id="experience">
+        <div class="container">
+          <h2>Experience</h2>
+          <div class="jobs">
+            <article class="job">
+              <p class="job-date">July 2026 to present</p>
+              <h3>Web Developer</h3>
+              <p class="job-company">Creative Werk Designs</p>
+              <ul>
+                <li>Develop and maintain websites using WordPress, PHP, HTML, CSS and JavaScript.</li>
+                <li>Customize WordPress websites and roll out feature updates.</li>
+                <li>Build responsive layouts and improve user interfaces on existing websites.</li>
+                <li>Troubleshoot and fix technical issues as part of ongoing maintenance.</li>
+              </ul>
+            </article>
+            <article class="job">
+              <p class="job-date">December 2025 to March 2026</p>
+              <h3>Web Development Intern</h3>
+              <p class="job-company">Creative Werk Designs</p>
+              <ul>
+                <li>Assisted in building and maintaining responsive web applications.</li>
+                <li>Worked with PHP, MySQL, HTML, CSS and JavaScript to add and improve website functionality.</li>
+                <li>Took part in testing, debugging and optimizing web applications.</li>
+              </ul>
+            </article>
+          </div>
+        </div>
+      </section>
+
+      <!-- Education and certificates -->
+      <section class="section" id="education">
+        <div class="container columns">
+          <div>
+            <h2>Education</h2>
+            <div class="entry">
+              <h3>Master of Computer Applications (MCA)</h3>
+              <p>CHARUSAT, currently pursuing</p>
+            </div>
+            <div class="entry">
+              <h3>Bachelor of Computer Applications (BCA)</h3>
+              <p>Dharmsinh Desai University, July 2023 to May 2026</p>
+            </div>
+          </div>
+          <div>
+            <h2>Certificates</h2>
+            <div class="entry">
+              <h3><a href="/certificates/python_data_science.pdf" target="_blank" rel="noopener">Python for Data Science, AI &amp; Development</a></h3>
+              <p>IBM, June 2026</p>
+            </div>
+            <div class="entry">
+              <h3><a href="/certificates/postman_api_testing.pdf" target="_blank" rel="noopener">Apply API Testing Fundamentals Using Postman</a></h3>
+              <p>EDUCBA, April 2026</p>
+            </div>
+            <div class="entry">
+              <h3><a href="/certificates/oracle_java.pdf" target="_blank" rel="noopener">Oracle Java Foundations</a></h3>
+              <p>Oracle, August 2025</p>
+            </div>
+          </div>
+        </div>
+      </section>
+
+      <!-- Contact -->
+      <section class="section section-contact" id="contact">
+        <div class="container">
+          <div class="contact-card">
+            <div class="contact-intro">
+              <h2>Tell me about your project</h2>
+              <div class="contact-links">
+                <a href="https://www.linkedin.com/in/devansh-panchal/" target="_blank" rel="noopener">LinkedIn</a>
+                <a href="https://github.com/devansh-source" target="_blank" rel="noopener">GitHub</a>
+              </div>
+            </div>
+            <form class="contact-form" id="contact-form">
+              <div class="form-row">
+                <div class="field">
+                  <label for="name">Your name</label>
+                  <input id="name" name="name" type="text" autocomplete="name" required />
+                </div>
+                <div class="field">
+                  <label for="email">Your email</label>
+                  <input id="email" name="email" type="email" autocomplete="email" required />
+                </div>
+              </div>
+              <div class="field">
+                <label for="message">Your message</label>
+                <textarea id="message" name="message" rows="5" required></textarea>
+              </div>
+              <button class="btn btn-dark" type="submit">Send message</button>
+              <p class="form-status" role="status" aria-live="polite"></p>
+            </form>
+          </div>
+        </div>
+      </section>
+    </main>
+
+    <footer class="footer">
+      <p class="container">Devansh Panchal, web developer</p>
+    </footer>
+
+    <script type="module" src="js/main.js"></script>
   </body>
 </html>
