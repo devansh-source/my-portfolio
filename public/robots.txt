@@ -1,4 +1,4 @@
 User-agent: *
 Allow: /
 
-Sitemap: https://my-portfolio-lime-three-29.vercel.app/sitemap.xml
+Sitemap: https://devansh-panchal.vercel.app/sitemap.xml

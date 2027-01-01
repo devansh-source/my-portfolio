@@ -2,7 +2,7 @@
 
 My personal portfolio, with my projects, experience, education and certifications.
 
-**Live site:** https://my-portfolio-lime-three-29.vercel.app/
+**Live site:** https://devansh-panchal.vercel.app/
 
 ## Built with
 
